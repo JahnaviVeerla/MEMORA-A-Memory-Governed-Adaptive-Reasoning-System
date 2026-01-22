@@ -1,0 +1,5 @@
+{
+  "name": "Memora: Memory-Governed Adaptive System",
+  "description": "A hackathon-ready mental wellness companion that uses Qdrant-inspired vector memory, reinforcement, and temporal decay to evolve its behavior from reflective to structured interventions based on user history.",
+  "requestFramePermissions": []
+}
